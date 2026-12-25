@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "mutantz",
+  "kind": "effect",
+  "style": "filter-eq",
+  "family": "Filter",
+  "tags": ["filter", "envelope-follower", "lfo", "sidechain", "analog-modeling", "self-oscillation", "90s", "circuit-bent"],
+  "clap": ["audio-effect", "filter", "stereo"],
+  "vst3": "Fx|Filter"
+}

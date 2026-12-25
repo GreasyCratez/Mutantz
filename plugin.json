@@ -1,0 +1,28 @@
+{
+  "name": "Mutantz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Mtnz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "MUTANTZ",
+  "knobs": [
+    { "parameter": 12, "label": "Cutoff" },
+    { "parameter": 13, "label": "Reso" },
+    { "parameter": 11, "label": "Env" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 9, "label": "Depth" },
+    { "parameter": 7, "label": "Rate" },
+    { "parameter": 29, "label": "Mix" }
+  ],
+  "file32": "VST/mutantz-arm32.so",
+  "file64": "VST/mutantz-arm64.so",
+  "description": "A stereo analogue-style filter rack from the 1990s: two creamy 24 dB filters that keep their low end, each with an envelope follower that breathes with the drums, an LFO in Hz or note values and a level stage. Link moves both sides together, or let them argue. Chop, drive, side chain from another track and live response curves. With a BENT page of eight circuit bends.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

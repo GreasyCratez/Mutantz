@@ -1,0 +1,1580 @@
+{
+ "look": {
+  "sky": [
+   0.19,
+   0.18,
+   0.22
+  ],
+  "sky_power": 0.7,
+  "exposure": 0.42,
+  "lights": [
+   [
+    [
+     -8,
+     6,
+     15
+    ],
+    900,
+    [
+     1.0,
+     0.97,
+     0.94
+    ],
+    9,
+    6
+   ],
+   [
+    [
+     2,
+     -12,
+     9
+    ],
+    380,
+    [
+     1.0,
+     0.98,
+     0.98
+    ],
+    14,
+    4
+   ],
+   [
+    [
+     12,
+     2,
+     7
+    ],
+    300,
+    [
+     0.92,
+     0.94,
+     1.0
+    ],
+    4,
+    8
+   ],
+   [
+    [
+     0,
+     10,
+     7
+    ],
+    320,
+    [
+     1.0,
+     0.96,
+     0.92
+    ],
+    13,
+    1.2
+   ]
+  ]
+ },
+ "pages": [
+  {
+   "name": "filter",
+   "parts": [
+    {
+     "kind": "print",
+     "picture": "print_filter.png",
+     "q": [
+      4,
+      4,
+      1276,
+      262
+     ],
+     "side": [
+      58,
+      26,
+      130
+     ],
+     "bevel": 0.035,
+     "mat": {
+      "rough": 0.46,
+      "spec": 0.32
+     }
+    },
+    {
+     "kind": "print",
+     "picture": "print_filter.png",
+     "q": [
+      4,
+      268,
+      1276,
+      624
+     ],
+     "side": [
+      58,
+      26,
+      130
+     ],
+     "bevel": 0.035,
+     "mat": {
+      "rough": 0.46,
+      "spec": 0.32
+     }
+    },
+    {
+     "kind": "hole",
+     "q": [
+      13,
+      28,
+      43,
+      44
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 28,
+     "y": 36,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      13,
+      222,
+      43,
+      238
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 28,
+     "y": 230,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      1237,
+      28,
+      1267,
+      44
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 1252,
+     "y": 36,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      1237,
+      222,
+      1267,
+      238
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 1252,
+     "y": 230,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      13,
+      294,
+      43,
+      310
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 28,
+     "y": 302,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      13,
+      582,
+      43,
+      598
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 28,
+     "y": 590,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      1237,
+      294,
+      1267,
+      310
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 1252,
+     "y": 302,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      1237,
+      582,
+      1267,
+      598
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 1252,
+     "y": 590,
+     "r": 11
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "yellow",
+     "x": 200,
+     "y": 124,
+     "r": 66
+    },
+    {
+     "kind": "window",
+     "q": [
+      136,
+      212,
+      264,
+      250
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "yellow",
+     "x": 1080,
+     "y": 124,
+     "r": 66
+    },
+    {
+     "kind": "window",
+     "q": [
+      1016,
+      212,
+      1144,
+      250
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "white",
+     "x": 394,
+     "y": 216,
+     "r": 29
+    },
+    {
+     "kind": "window",
+     "q": [
+      438,
+      205,
+      544,
+      245
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "white",
+     "x": 886,
+     "y": 216,
+     "r": 29
+    },
+    {
+     "kind": "window",
+     "q": [
+      736,
+      205,
+      842,
+      245
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "coral",
+     "x": 110,
+     "y": 334,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      166,
+      320,
+      332,
+      364
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "lime",
+     "x": 110,
+     "y": 448,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      166,
+      434,
+      332,
+      478
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "cyan",
+     "x": 110,
+     "y": 562,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      166,
+      548,
+      332,
+      592
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "lime",
+     "x": 406,
+     "y": 334,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      462,
+      320,
+      624,
+      364
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "lime",
+     "x": 406,
+     "y": 448,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      462,
+      434,
+      624,
+      478
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "lime",
+     "x": 406,
+     "y": 562,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      462,
+      548,
+      624,
+      592
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "lime",
+     "x": 874,
+     "y": 334,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      656,
+      320,
+      818,
+      364
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "lime",
+     "x": 874,
+     "y": 448,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      656,
+      434,
+      818,
+      478
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "lime",
+     "x": 874,
+     "y": 562,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      656,
+      548,
+      818,
+      592
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "coral",
+     "x": 1170,
+     "y": 334,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      948,
+      320,
+      1114,
+      364
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "lime",
+     "x": 1170,
+     "y": 448,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      948,
+      434,
+      1114,
+      478
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "cyan",
+     "x": 1170,
+     "y": 562,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      948,
+      548,
+      1114,
+      592
+     ]
+    },
+    {
+     "kind": "glass",
+     "q": [
+      356,
+      14,
+      924,
+      160
+     ]
+    },
+    {
+     "kind": "lamp",
+     "x": 318,
+     "y": 415,
+     "r": 9,
+     "colour": "lime"
+    },
+    {
+     "kind": "lamp",
+     "x": 318,
+     "y": 529,
+     "r": 9,
+     "colour": "cyan"
+    },
+    {
+     "kind": "lamp",
+     "x": 962,
+     "y": 415,
+     "r": 9,
+     "colour": "lime"
+    },
+    {
+     "kind": "lamp",
+     "x": 962,
+     "y": 529,
+     "r": 9,
+     "colour": "cyan"
+    }
+   ]
+  },
+  {
+   "name": "lfo",
+   "parts": [
+    {
+     "kind": "print",
+     "picture": "print_lfo.png",
+     "q": [
+      4,
+      4,
+      1276,
+      262
+     ],
+     "side": [
+      58,
+      26,
+      130
+     ],
+     "bevel": 0.035,
+     "mat": {
+      "rough": 0.46,
+      "spec": 0.32
+     }
+    },
+    {
+     "kind": "print",
+     "picture": "print_lfo.png",
+     "q": [
+      4,
+      268,
+      1276,
+      624
+     ],
+     "side": [
+      58,
+      26,
+      130
+     ],
+     "bevel": 0.035,
+     "mat": {
+      "rough": 0.46,
+      "spec": 0.32
+     }
+    },
+    {
+     "kind": "hole",
+     "q": [
+      13,
+      28,
+      43,
+      44
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 28,
+     "y": 36,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      13,
+      222,
+      43,
+      238
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 28,
+     "y": 230,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      1237,
+      28,
+      1267,
+      44
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 1252,
+     "y": 36,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      1237,
+      222,
+      1267,
+      238
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 1252,
+     "y": 230,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      13,
+      294,
+      43,
+      310
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 28,
+     "y": 302,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      13,
+      582,
+      43,
+      598
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 28,
+     "y": 590,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      1237,
+      294,
+      1267,
+      310
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 1252,
+     "y": 302,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      1237,
+      582,
+      1267,
+      598
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 1252,
+     "y": 590,
+     "r": 11
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "cyan",
+     "x": 200,
+     "y": 124,
+     "r": 66
+    },
+    {
+     "kind": "window",
+     "q": [
+      136,
+      212,
+      264,
+      250
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "cyan",
+     "x": 1080,
+     "y": 124,
+     "r": 66
+    },
+    {
+     "kind": "window",
+     "q": [
+      1016,
+      212,
+      1144,
+      250
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "cyan",
+     "x": 394,
+     "y": 216,
+     "r": 29
+    },
+    {
+     "kind": "window",
+     "q": [
+      438,
+      205,
+      544,
+      245
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "cyan",
+     "x": 886,
+     "y": 216,
+     "r": 29
+    },
+    {
+     "kind": "window",
+     "q": [
+      736,
+      205,
+      842,
+      245
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "cyan",
+     "x": 110,
+     "y": 334,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      166,
+      320,
+      332,
+      364
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "cyan",
+     "x": 406,
+     "y": 334,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      462,
+      320,
+      624,
+      364
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "cyan",
+     "x": 874,
+     "y": 334,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      656,
+      320,
+      818,
+      364
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "white",
+     "x": 874,
+     "y": 448,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      656,
+      434,
+      818,
+      478
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "cyan",
+     "x": 1170,
+     "y": 334,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      948,
+      320,
+      1114,
+      364
+     ]
+    },
+    {
+     "kind": "glass",
+     "q": [
+      356,
+      14,
+      924,
+      160
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      68,
+      432,
+      116,
+      486
+     ],
+     "picture": "key_tri_48.png",
+     "lit": "key_tri_48_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      122,
+      432,
+      170,
+      486
+     ],
+     "picture": "key_square_48.png",
+     "lit": "key_square_48_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      176,
+      432,
+      224,
+      486
+     ],
+     "picture": "key_up_48.png",
+     "lit": "key_up_48_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      230,
+      432,
+      278,
+      486
+     ],
+     "picture": "key_down_48.png",
+     "lit": "key_down_48_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      284,
+      432,
+      332,
+      486
+     ],
+     "picture": "key_random_48.png",
+     "lit": "key_random_48_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      66,
+      546,
+      151,
+      600
+     ],
+     "picture": "key_vcf_85.png",
+     "lit": "key_vcf_85_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      157,
+      546,
+      242,
+      600
+     ],
+     "picture": "key_both_85.png",
+     "lit": "key_both_85_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      248,
+      546,
+      333,
+      600
+     ],
+     "picture": "key_vca_85.png",
+     "lit": "key_vca_85_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      408,
+      432,
+      580,
+      486
+     ],
+     "picture": "key_sync_172.png",
+     "lit": "key_sync_172_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      408,
+      546,
+      580,
+      600
+     ],
+     "picture": "key_restart_172.png",
+     "lit": "key_restart_172_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      700,
+      546,
+      872,
+      600
+     ],
+     "picture": "key_link_172.png",
+     "lit": "key_link_172_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      948,
+      432,
+      996,
+      486
+     ],
+     "picture": "key_tri_48.png",
+     "lit": "key_tri_48_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      1002,
+      432,
+      1050,
+      486
+     ],
+     "picture": "key_square_48.png",
+     "lit": "key_square_48_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      1056,
+      432,
+      1104,
+      486
+     ],
+     "picture": "key_up_48.png",
+     "lit": "key_up_48_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      1110,
+      432,
+      1158,
+      486
+     ],
+     "picture": "key_down_48.png",
+     "lit": "key_down_48_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      1164,
+      432,
+      1212,
+      486
+     ],
+     "picture": "key_random_48.png",
+     "lit": "key_random_48_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      946,
+      546,
+      1031,
+      600
+     ],
+     "picture": "key_vcf_85.png",
+     "lit": "key_vcf_85_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      1037,
+      546,
+      1122,
+      600
+     ],
+     "picture": "key_both_85.png",
+     "lit": "key_both_85_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      1128,
+      546,
+      1213,
+      600
+     ],
+     "picture": "key_vca_85.png",
+     "lit": "key_vca_85_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "lamp",
+     "x": 88,
+     "y": 238,
+     "r": 9,
+     "colour": "cyan"
+    },
+    {
+     "kind": "lamp",
+     "x": 1192,
+     "y": 238,
+     "r": 9,
+     "colour": "cyan"
+    }
+   ]
+  },
+  {
+   "name": "source",
+   "parts": [
+    {
+     "kind": "print",
+     "picture": "print_source.png",
+     "q": [
+      4,
+      4,
+      1276,
+      262
+     ],
+     "side": [
+      58,
+      26,
+      130
+     ],
+     "bevel": 0.035,
+     "mat": {
+      "rough": 0.46,
+      "spec": 0.32
+     }
+    },
+    {
+     "kind": "print",
+     "picture": "print_source.png",
+     "q": [
+      4,
+      268,
+      1276,
+      624
+     ],
+     "side": [
+      58,
+      26,
+      130
+     ],
+     "bevel": 0.035,
+     "mat": {
+      "rough": 0.46,
+      "spec": 0.32
+     }
+    },
+    {
+     "kind": "hole",
+     "q": [
+      13,
+      28,
+      43,
+      44
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 28,
+     "y": 36,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      13,
+      222,
+      43,
+      238
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 28,
+     "y": 230,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      1237,
+      28,
+      1267,
+      44
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 1252,
+     "y": 36,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      1237,
+      222,
+      1267,
+      238
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 1252,
+     "y": 230,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      13,
+      294,
+      43,
+      310
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 28,
+     "y": 302,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      13,
+      582,
+      43,
+      598
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 28,
+     "y": 590,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      1237,
+      294,
+      1267,
+      310
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 1252,
+     "y": 302,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      1237,
+      582,
+      1267,
+      598
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 1252,
+     "y": 590,
+     "r": 11
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "lime",
+     "x": 200,
+     "y": 124,
+     "r": 66
+    },
+    {
+     "kind": "window",
+     "q": [
+      136,
+      212,
+      264,
+      250
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "lime",
+     "x": 1080,
+     "y": 124,
+     "r": 66
+    },
+    {
+     "kind": "window",
+     "q": [
+      1016,
+      212,
+      1144,
+      250
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "white",
+     "x": 394,
+     "y": 216,
+     "r": 29
+    },
+    {
+     "kind": "window",
+     "q": [
+      438,
+      205,
+      544,
+      245
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "white",
+     "x": 886,
+     "y": 216,
+     "r": 29
+    },
+    {
+     "kind": "window",
+     "q": [
+      736,
+      205,
+      842,
+      245
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "lime",
+     "x": 110,
+     "y": 334,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      166,
+      320,
+      332,
+      364
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "cap",
+     "colour": "lime",
+     "x": 1170,
+     "y": 334,
+     "r": 36
+    },
+    {
+     "kind": "window",
+     "q": [
+      948,
+      320,
+      1114,
+      364
+     ]
+    },
+    {
+     "kind": "glass",
+     "q": [
+      356,
+      14,
+      924,
+      160
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      66,
+      432,
+      197,
+      486
+     ],
+     "picture": "key_env_131.png",
+     "lit": "key_env_131_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      203,
+      432,
+      334,
+      486
+     ],
+     "picture": "key_gate_131.png",
+     "lit": "key_gate_131_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      112,
+      546,
+      288,
+      600
+     ],
+     "picture": "key_vca_176.png",
+     "lit": "key_vca_176_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      946,
+      432,
+      1077,
+      486
+     ],
+     "picture": "key_env_131.png",
+     "lit": "key_env_131_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      1083,
+      432,
+      1214,
+      486
+     ],
+     "picture": "key_gate_131.png",
+     "lit": "key_gate_131_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      992,
+      546,
+      1168,
+      600
+     ],
+     "picture": "key_vca_176.png",
+     "lit": "key_vca_176_lit.png",
+     "side": [
+      34,
+      30,
+      46
+     ]
+    },
+    {
+     "kind": "lamp",
+     "x": 88,
+     "y": 238,
+     "r": 9,
+     "colour": "lime"
+    },
+    {
+     "kind": "lamp",
+     "x": 1192,
+     "y": 238,
+     "r": 9,
+     "colour": "lime"
+    }
+   ]
+  }
+ ]
+}
